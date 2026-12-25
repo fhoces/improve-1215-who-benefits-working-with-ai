@@ -1,0 +1,17 @@
+choice	what we do	where it comes from	effect on the main number
+percentile rule	that of Stata's "summarize, detail": position n*p/100, next value up, or the mean of two neighbours at a whole number	analysis_primary.do lines 71 and 72; the article does not name a rule	with numpy's default rule the spreads without AI are 5.81 and 5.73 in place of 5.84 and 5.80
+calibration set to 0	the regression is kept and every participant gets calibration 0 in the prediction	analysis_primary.do lines 66 to 68; article, section 4.3	this is the counterfactual itself
+IQ in the regression of Figure 3	accuracy, calibration and the puzzle score, each times the treatment	analysis_primary.do line 63; the article says "Equation (3)" and "each skill"	without the puzzle score the spreads are 5.76, 3.72, 5.75 and 2.08
+standard errors	White errors times n/(n-k), as "robust" in Stata	analysis_primary.do lines 10 to 20	none, the spreads use no errors
+intervals of Figure 2	t distribution with n-k = 726 degrees of freedom	"lincom" in analysis_primary.do lines 30 to 33	none
+single precision	generated variables are rounded to float where Stata does so	Stata default; the code sets no other type	below the digits shown
+answer of exactly 50 percent	counts as half right	data_clean_augment.do line 9	counted as wrong, the spreads are 7.40, 4.11, 7.40 and 2.60
+rounds that ran out of time	left out: 275	data_clean_augment.do lines 1 to 5; article, section 3.5	a planted error shows that all four spreads miss when they are kept
+standardized skills	within session, divided by n-1, over all 732 participants	data_clean_augment.do lines 26 to 32; note to Table 2	none on the spreads, which use the plain measures
+sample	first day of a participant, not group 3, approved by the platform, last page reached	rawdata/main.do lines 192 to 200	the first-day rule and the last-page rule were each changed as a planted error, and the checks caught both: see log/clean_copy_and_planted.txt
+repeated rows	the first in file order is kept; there are none	rawdata/main.do line 197	none; the days read in the opposite order give the same result
+missing values	a missing image number would count as over 21, and a missing answer as wrong, in the authors' code; there are none	rawdata/main.do line 208; data_clean_augment.do lines 8 to 10	none
+seconds on each page	computed again from the page clock, not taken from the authors' file with that column; both are equal in all 203,803 rows	pagetimes.py in the package	none, not used in the main result
+columns dropped by name	we select the columns we need in place of dropping the others by a pattern of the name	rawdata/main.do lines 81 to 98	none
+text encoding	UTF-8, byte-order mark removed	not stated	none
+right answers of the puzzles	read by the script from the authors' program, not repeated in this repository	rawdata/main.do, the lines that make the puzzle score	none

@@ -1,0 +1,18 @@
+Fri Dec 25 00:13:25 PST 2026
+clean copy: exit code 0
+  same: checks.txt
+  same: tier1_figure2.tsv
+  same: tier1_figure3.tsv
+  same: tier1_table2.tsv
+  same: tier2_counts.tsv
+  same: tier2_figure2.tsv
+  same: tier2_figure3.tsv
+  same: tier2_table2.tsv
+rounds that ran out of time are kept: exit code 1, 111 lines FAIL (5 without the error), 8 of them on the spreads
+standard deviation divided by n: exit code 1, 35 lines FAIL (5 without the error), 0 of them on the spreads
+errors without the factor n/(n-k): exit code 1, 29 lines FAIL (5 without the error), 0 of them on the spreads
+image 40 counted as under 21: exit code 1, 58 lines FAIL (5 without the error), 4 of them on the spreads
+participants who did not finish are kept: exit code 1, 0 lines FAIL (5 without the error), 0 of them on the spreads; Stopped: ValueError at run_all.py:141 > run_all.py:123 > tier1.py:116 > tier1.py:43
+last day of a participant in place of the first: exit code 1, 105 lines FAIL (5 without the error), 4 of them on the spreads
+one wrong answer in the key of the puzzles: exit code 1, 29 lines FAIL (5 without the error), 4 of them on the spreads
+control and AI blocks swapped: exit code 1, 64 lines FAIL (5 without the error), 4 of them on the spreads

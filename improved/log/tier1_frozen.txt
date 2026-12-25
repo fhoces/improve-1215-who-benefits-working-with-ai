@@ -1,0 +1,9 @@
+TIER 1 FROZEN before tier 2 was written. Clock: Fri Dec 25 00:02:39 PST 2026
+72 of 72 checks passed on the first run. sha256:
+3d18fff86bc1470f76919d0b7613914f95e0cfa6109cebe451e579940080d7ec  code/stata_like.py
+cac9ebba7123519d606982b385a3c6ce4e076f721c7c128f156937690711893b  code/tier1.py
+7ff1d441fe7cdd194c00dbad392e8080c9fc730f5f0c6e088d99279b223e8f1e  code/targets.py
+648df42b0369630377fdce47e3d615375f13d22ccb2be3dad042ae87cbd62c06  out/tier1_figure2.tsv
+3fdde3b5685c4d7616c2c0a9d101355d3b1ab0511d5877932dab2ecf314594c8  out/tier1_figure3.tsv
+99a1d292078a220ce8b29acabc5811797f87637cc6ea19930eff34c17758c4a2  out/tier1_table2.tsv
+d6684393e9ae96ffd762d97810a06b3787c362c5161d0ce2304160c80ae59bdf  out/checks_tier1.txt

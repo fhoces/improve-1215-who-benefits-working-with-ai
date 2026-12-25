@@ -1,0 +1,13 @@
+what	case	value	place
+spread	Actual, Without AI	5.84	article, section 4.3
+spread	Actual, With AI	3.86	article, section 4.3
+spread	Calibrated, Without AI	5.80	article, section 4.3
+spread	Calibrated, With AI	2.30	article, section 4.3
+count	participants	732	article, section 4.1
+count	first session	376	article, section 4.1
+count	second session	356	article, section 4.1
+count	with AI	493	article, section 4.1
+count	without AI	239	article, section 4.1
+count	timed_out	275	article, section 3.5
+count	rows	117120	article, section 3.5
+count	rows_kept	116845	article, section 3.5

@@ -1,0 +1,30 @@
+FROZEN before any run of our code. Clock: Fri Dec 25 00:01:05 PST 2026
+
+Main number: Figure 3, the interquartile range of predicted accuracy, in four cases:
+as people are, without AI 5.84 and with AI 3.86; with calibration set to 0, without AI 5.80 and with AI 2.30. 732 participants.
+
+Match rule (word for word from the plan): "the four spreads round to 5.84, 3.86, 5.80 and 2.30.
+Test that it can fail: the percentile rule of numpy, and calibration left as it is."
+
+Other checks: the eight percentiles typed in the authors' code, at four decimals. Table 2 against tables/reg_table.csv. 732 participants.
+Added by the builder before the run: the 12 numbers of Figure 2 typed in the same code (at four decimals), and the measures of
+each participant against data/skills.dta.
+
+Stop: tier 2 does not give the 732 participants after one search for the cause. Then tier 1 stands at level 6 and the gap is reported.
+Tier 1 is run, compared and frozen before tier 2 starts.
+
+Choices the code leaves open:
+- Percentile rule: that of "summarize, detail" (position n*p/100; mean of two neighbours when it is a whole number, else the next value up).
+- Single precision: Stata stores generated variables as float. We round to float at the same places.
+- Rows dropped as repeats keep the first in file order. We keep the file order and count such rows.
+- A missing answer would count as wrong (0) and a missing image number as "over 21" in the authors' code. We count such rows.
+- Text encoding of the exports (some files start with a byte-order mark). We read UTF-8.
+
+What was already seen: the paper's numbers, the typed percentiles, tables/reg_table.csv, the column names and missing counts of the
+prepared files, the number of rows of the raw exports. No regression, percentile or mean had been computed.
+
+ADDED AFTER THE FIRST RUN OF TIER 2 (Fri Dec 25 00:03:18 PST 2026). The rule above did not change.
+- The first run gave 5 FAIL lines: five background columns differ from data/experiment_raw.dta. The authors' own two files differ there in the
+  same way. The lines stay FAIL. They no longer change the exit code.
+- Checks added: Table 2 as printed in the article (one line for each tier), and one line for each of the five columns that shows the size or
+  the kind of the difference.

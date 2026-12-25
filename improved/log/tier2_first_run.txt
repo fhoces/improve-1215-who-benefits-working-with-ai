@@ -1,0 +1,226 @@
+Fri Dec 25 00:02:39 PST 2026
+TIER 1 (from the prepared file): main number, Figure 3 as printed (rule set before the first run)
+PASS	spread, Actual, Without AI	ours 5.842979	theirs 5.84
+PASS	spread, Actual, With AI	ours 3.855812	theirs 3.86
+PASS	spread, Calibrated, Without AI	ours 5.797421	theirs 5.80
+PASS	spread, Calibrated, With AI	ours 2.300728	theirs 2.30
+
+TIER 1 (from the prepared file): counts as printed
+PASS	participants	ours 732	theirs 732
+PASS	first session	ours 376	theirs 376
+PASS	second session	ours 356	theirs 356
+PASS	with AI	ours 493	theirs 493
+PASS	without AI	ours 239	theirs 239
+PASS	timed_out	ours 275	theirs 275
+PASS	rows	ours 117120	theirs 117120
+PASS	rows_kept	ours 116845	theirs 116845
+PASS	answers or images with a missing value	ours 0	theirs 0
+
+TIER 1 (from the prepared file): the eight percentiles the authors typed in their code, at four decimals
+PASS	q25, Actual, Without AI	ours 62.639511	theirs 62.63951
+PASS	q75, Actual, Without AI	ours 68.482491	theirs 68.48249
+PASS	q25, Actual, With AI	ours 70.627800	theirs 70.6278
+PASS	q75, Actual, With AI	ours 74.483612	theirs 74.48361
+PASS	q25, Calibrated, Without AI	ours 62.839619	theirs 62.83962
+PASS	q75, Calibrated, Without AI	ours 68.637039	theirs 68.63704
+PASS	q25, Calibrated, With AI	ours 73.049004	theirs 73.049
+PASS	q75, Calibrated, With AI	ours 75.349731	theirs 75.34973
+
+TIER 1 (from the prepared file): Table 2, coefficients and errors against tables/reg_table.csv, two decimals
+PASS	same cells in the table	ours 20	theirs 20
+PASS	column 1, subject_treat	ours 6.9256 (0.5565)	theirs 6.93 (0.56)
+PASS	column 2, subject_treat	ours 6.2705 (0.4715)	theirs 6.27 (0.47)
+PASS	column 3, subject_treat	ours 6.1571 (0.4738)	theirs 6.16 (0.47)
+PASS	column 4, subject_treat	ours 6.2738 (0.4703)	theirs 6.27 (0.47)
+PASS	column 2, acc0_scale	ours 4.0532 (0.3788)	theirs 4.05 (0.38)
+PASS	column 3, acc0_scale	ours 3.9598 (0.4494)	theirs 3.96 (0.45)
+PASS	column 4, acc0_scale	ours 3.5963 (0.4510)	theirs 3.60 (0.45)
+PASS	column 2, acc0_scale_treat	ours -1.5691 (0.4955)	theirs -1.57 (0.50)
+PASS	column 3, acc0_scale_treat	ours -2.1635 (0.5660)	theirs -2.16 (0.57)
+PASS	column 4, acc0_scale_treat	ours -1.8312 (0.5720)	theirs -1.83 (0.57)
+PASS	column 3, cal0_scale	ours 0.1937 (0.4398)	theirs 0.19 (0.44)
+PASS	column 4, cal0_scale	ours 0.1057 (0.4347)	theirs 0.11 (0.43)
+PASS	column 3, cal0_scale_treat	ours 1.3474 (0.5375)	theirs 1.35 (0.54)
+PASS	column 4, cal0_scale_treat	ours 1.4003 (0.5401)	theirs 1.40 (0.54)
+PASS	column 4, iq_scale	ours 1.1701 (0.4265)	theirs 1.17 (0.43)
+PASS	column 4, iq_scale_treat	ours -1.0095 (0.5141)	theirs -1.01 (0.51)
+PASS	column 1, _cons	ours 65.4597 (0.4804)	theirs 65.46 (0.48)
+PASS	column 2, _cons	ours 65.9647 (0.3906)	theirs 65.96 (0.39)
+PASS	column 3, _cons	ours 65.9874 (0.3970)	theirs 65.99 (0.40)
+PASS	column 4, _cons	ours 65.8787 (0.3916)	theirs 65.88 (0.39)
+PASS	column 1, observations	ours 732	theirs 732
+PASS	column 2, observations	ours 732	theirs 732
+PASS	column 3, observations	ours 732	theirs 732
+PASS	column 4, observations	ours 732	theirs 732
+
+TIER 1 (from the prepared file): Figure 2, the 12 numbers the authors typed in their code, at four decimals
+PASS	mean, -A,+C	ours 9.668023	theirs 9.668023
+PASS	lb, -A,+C	ours 7.431570	theirs 7.43157
+PASS	ub, -A,+C	ours 11.904477	theirs 11.90448
+PASS	mean, -A,-C	ours 6.973174	theirs 6.973174
+PASS	lb, -A,-C	ours 5.459104	theirs 5.459104
+PASS	ub, -A,-C	ours 8.487243	theirs 8.487243
+PASS	mean, +A,+C	ours 5.341034	theirs 5.341034
+PASS	lb, +A,+C	ours 4.006585	theirs 4.006585
+PASS	ub, +A,+C	ours 6.675484	theirs 6.675484
+PASS	mean, +A,-C	ours 2.646185	theirs 2.646185
+PASS	lb, +A,-C	ours 0.702304	theirs .7023037
+PASS	ub, +A,-C	ours 4.590066	theirs 4.590066
+
+TIER 1 (from the prepared file): measures of each participant against data/skills.dta (largest difference over participants)
+PASS	participants in both files	ours 732	theirs 732
+PASS	acc0	ours largest difference 0.0e+00	theirs 0 (limit 1.0e-06)
+PASS	conf0	ours largest difference 0.0e+00	theirs 0 (limit 1.0e-06)
+PASS	net_conf0	ours largest difference 0.0e+00	theirs 0 (limit 1.0e-06)
+PASS	cal0	ours largest difference 0.0e+00	theirs 0 (limit 1.0e-06)
+PASS	acc1	ours largest difference 0.0e+00	theirs 0 (limit 1.0e-06)
+PASS	conf1	ours largest difference 0.0e+00	theirs 0 (limit 1.0e-06)
+PASS	net_conf1	ours largest difference 0.0e+00	theirs 0 (limit 1.0e-06)
+PASS	cal1	ours largest difference 0.0e+00	theirs 0 (limit 1.0e-06)
+PASS	iq	ours largest difference 0.0e+00	theirs 0 (limit 1.0e-06)
+PASS	session	ours largest difference 0.0e+00	theirs 0 (limit 1.0e-06)
+PASS	subject_treat	ours largest difference 0.0e+00	theirs 0 (limit 1.0e-06)
+
+TIER 1: wrong versions that must miss the match rule (PASS means that the wrong version is caught)
+PASS	percentile rule of numpy	ours 5.81 3.86 5.73 2.30	theirs 5.84 3.86 5.80 2.30
+PASS	calibration left as it is	ours 5.84 3.86 5.84 3.86	theirs 5.84 3.86 5.80 2.30
+
+TIER 2: from the raw exports to the prepared file
+PASS	participants	ours 732	theirs 732
+PASS	seconds on each page, computed from the page clock, against the authors' files: rows that differ	ours 0	theirs 0
+PASS	rawdata/data_cleaned.dta: rows in both	ours 117120	theirs 117120
+PASS	rawdata/data_cleaned.dta: same columns	ours 23	theirs 23
+PASS	rawdata/data_cleaned.dta: block, cells that differ	ours 0	theirs 0
+PASS	rawdata/data_cleaned.dta: prob, cells that differ	ours 0	theirs 0
+PASS	rawdata/data_cleaned.dta: prob_ai, cells that differ	ours 0	theirs 0
+PASS	rawdata/data_cleaned.dta: truth, cells that differ	ours 0	theirs 0
+PASS	rawdata/data_cleaned.dta: time_response, cells that differ	ours 0	theirs 0
+PASS	rawdata/data_cleaned.dta: image, cells that differ	ours 0	theirs 0
+PASS	rawdata/data_cleaned.dta: image_treat, cells that differ	ours 0	theirs 0
+PASS	rawdata/data_cleaned.dta: subject_treat, cells that differ	ours 0	theirs 0
+PASS	rawdata/data_cleaned.dta: time_total, cells that differ	ours 0	theirs 0
+PASS	rawdata/data_cleaned.dta: iq, cells that differ	ours 0	theirs 0
+PASS	rawdata/data_cleaned.dta: bonus, cells that differ	ours 0	theirs 0
+PASS	rawdata/data_cleaned.dta: age, cells that differ	ours 0	theirs 0
+PASS	rawdata/data_cleaned.dta: sex, cells that differ	ours 0	theirs 0
+PASS	rawdata/data_cleaned.dta: ethnicity, cells that differ	ours 0	theirs 0
+PASS	rawdata/data_cleaned.dta: country_of_birth, cells that differ	ours 0	theirs 0
+PASS	rawdata/data_cleaned.dta: country_of_residence, cells that differ	ours 0	theirs 0
+PASS	rawdata/data_cleaned.dta: nationality, cells that differ	ours 0	theirs 0
+PASS	rawdata/data_cleaned.dta: language, cells that differ	ours 0	theirs 0
+PASS	rawdata/data_cleaned.dta: status_student, cells that differ	ours 0	theirs 0
+PASS	rawdata/data_cleaned.dta: status_employment, cells that differ	ours 0	theirs 0
+PASS	rawdata/data_cleaned.dta: session, cells that differ	ours 0	theirs 0
+PASS	data/experiment_raw.dta: rows in both	ours 117120	theirs 117120
+PASS	data/experiment_raw.dta: same columns	ours 23	theirs 23
+PASS	data/experiment_raw.dta: block, cells that differ	ours 0	theirs 0
+PASS	data/experiment_raw.dta: prob, cells that differ	ours 0	theirs 0
+PASS	data/experiment_raw.dta: prob_ai, cells that differ	ours 0	theirs 0
+PASS	data/experiment_raw.dta: truth, cells that differ	ours 0	theirs 0
+PASS	data/experiment_raw.dta: time_response, cells that differ	ours 0	theirs 0
+PASS	data/experiment_raw.dta: image, cells that differ	ours 0	theirs 0
+PASS	data/experiment_raw.dta: image_treat, cells that differ	ours 0	theirs 0
+PASS	data/experiment_raw.dta: subject_treat, cells that differ	ours 0	theirs 0
+FAIL	data/experiment_raw.dta: time_total, cells that differ	ours 21242	theirs 0
+PASS	data/experiment_raw.dta: iq, cells that differ	ours 0	theirs 0
+PASS	data/experiment_raw.dta: bonus, cells that differ	ours 0	theirs 0
+PASS	data/experiment_raw.dta: age, cells that differ	ours 0	theirs 0
+PASS	data/experiment_raw.dta: sex, cells that differ	ours 0	theirs 0
+FAIL	data/experiment_raw.dta: ethnicity, cells that differ	ours 2240	theirs 0
+FAIL	data/experiment_raw.dta: country_of_birth, cells that differ	ours 1920	theirs 0
+PASS	data/experiment_raw.dta: country_of_residence, cells that differ	ours 0	theirs 0
+PASS	data/experiment_raw.dta: nationality, cells that differ	ours 0	theirs 0
+FAIL	data/experiment_raw.dta: language, cells that differ	ours 800	theirs 0
+FAIL	data/experiment_raw.dta: status_student, cells that differ	ours 31840	theirs 0
+PASS	data/experiment_raw.dta: status_employment, cells that differ	ours 0	theirs 0
+PASS	data/experiment_raw.dta: session, cells that differ	ours 0	theirs 0
+
+TIER 2 (from the raw exports): main number, Figure 3 as printed (rule set before the first run)
+PASS	spread, Actual, Without AI	ours 5.842979	theirs 5.84
+PASS	spread, Actual, With AI	ours 3.855812	theirs 3.86
+PASS	spread, Calibrated, Without AI	ours 5.797421	theirs 5.80
+PASS	spread, Calibrated, With AI	ours 2.300728	theirs 2.30
+
+TIER 2 (from the raw exports): counts as printed
+PASS	participants	ours 732	theirs 732
+PASS	first session	ours 376	theirs 376
+PASS	second session	ours 356	theirs 356
+PASS	with AI	ours 493	theirs 493
+PASS	without AI	ours 239	theirs 239
+PASS	timed_out	ours 275	theirs 275
+PASS	rows	ours 117120	theirs 117120
+PASS	rows_kept	ours 116845	theirs 116845
+PASS	answers or images with a missing value	ours 0	theirs 0
+
+TIER 2 (from the raw exports): the eight percentiles the authors typed in their code, at four decimals
+PASS	q25, Actual, Without AI	ours 62.639511	theirs 62.63951
+PASS	q75, Actual, Without AI	ours 68.482491	theirs 68.48249
+PASS	q25, Actual, With AI	ours 70.627800	theirs 70.6278
+PASS	q75, Actual, With AI	ours 74.483612	theirs 74.48361
+PASS	q25, Calibrated, Without AI	ours 62.839619	theirs 62.83962
+PASS	q75, Calibrated, Without AI	ours 68.637039	theirs 68.63704
+PASS	q25, Calibrated, With AI	ours 73.049004	theirs 73.049
+PASS	q75, Calibrated, With AI	ours 75.349731	theirs 75.34973
+
+TIER 2 (from the raw exports): Table 2, coefficients and errors against tables/reg_table.csv, two decimals
+PASS	same cells in the table	ours 20	theirs 20
+PASS	column 1, subject_treat	ours 6.9256 (0.5565)	theirs 6.93 (0.56)
+PASS	column 2, subject_treat	ours 6.2705 (0.4715)	theirs 6.27 (0.47)
+PASS	column 3, subject_treat	ours 6.1571 (0.4738)	theirs 6.16 (0.47)
+PASS	column 4, subject_treat	ours 6.2738 (0.4703)	theirs 6.27 (0.47)
+PASS	column 2, acc0_scale	ours 4.0532 (0.3788)	theirs 4.05 (0.38)
+PASS	column 3, acc0_scale	ours 3.9598 (0.4494)	theirs 3.96 (0.45)
+PASS	column 4, acc0_scale	ours 3.5963 (0.4510)	theirs 3.60 (0.45)
+PASS	column 2, acc0_scale_treat	ours -1.5691 (0.4955)	theirs -1.57 (0.50)
+PASS	column 3, acc0_scale_treat	ours -2.1635 (0.5660)	theirs -2.16 (0.57)
+PASS	column 4, acc0_scale_treat	ours -1.8312 (0.5720)	theirs -1.83 (0.57)
+PASS	column 3, cal0_scale	ours 0.1937 (0.4398)	theirs 0.19 (0.44)
+PASS	column 4, cal0_scale	ours 0.1057 (0.4347)	theirs 0.11 (0.43)
+PASS	column 3, cal0_scale_treat	ours 1.3474 (0.5375)	theirs 1.35 (0.54)
+PASS	column 4, cal0_scale_treat	ours 1.4003 (0.5401)	theirs 1.40 (0.54)
+PASS	column 4, iq_scale	ours 1.1701 (0.4265)	theirs 1.17 (0.43)
+PASS	column 4, iq_scale_treat	ours -1.0095 (0.5141)	theirs -1.01 (0.51)
+PASS	column 1, _cons	ours 65.4597 (0.4804)	theirs 65.46 (0.48)
+PASS	column 2, _cons	ours 65.9647 (0.3906)	theirs 65.96 (0.39)
+PASS	column 3, _cons	ours 65.9874 (0.3970)	theirs 65.99 (0.40)
+PASS	column 4, _cons	ours 65.8787 (0.3916)	theirs 65.88 (0.39)
+PASS	column 1, observations	ours 732	theirs 732
+PASS	column 2, observations	ours 732	theirs 732
+PASS	column 3, observations	ours 732	theirs 732
+PASS	column 4, observations	ours 732	theirs 732
+
+TIER 2 (from the raw exports): Figure 2, the 12 numbers the authors typed in their code, at four decimals
+PASS	mean, -A,+C	ours 9.668023	theirs 9.668023
+PASS	lb, -A,+C	ours 7.431570	theirs 7.43157
+PASS	ub, -A,+C	ours 11.904477	theirs 11.90448
+PASS	mean, -A,-C	ours 6.973174	theirs 6.973174
+PASS	lb, -A,-C	ours 5.459104	theirs 5.459104
+PASS	ub, -A,-C	ours 8.487243	theirs 8.487243
+PASS	mean, +A,+C	ours 5.341034	theirs 5.341034
+PASS	lb, +A,+C	ours 4.006585	theirs 4.006585
+PASS	ub, +A,+C	ours 6.675484	theirs 6.675484
+PASS	mean, +A,-C	ours 2.646185	theirs 2.646185
+PASS	lb, +A,-C	ours 0.702304	theirs .7023037
+PASS	ub, +A,-C	ours 4.590066	theirs 4.590066
+
+TIER 2 (from the raw exports): measures of each participant against data/skills.dta (largest difference over participants)
+PASS	participants in both files	ours 732	theirs 732
+PASS	acc0	ours largest difference 0.0e+00	theirs 0 (limit 1.0e-06)
+PASS	conf0	ours largest difference 0.0e+00	theirs 0 (limit 1.0e-06)
+PASS	net_conf0	ours largest difference 0.0e+00	theirs 0 (limit 1.0e-06)
+PASS	cal0	ours largest difference 0.0e+00	theirs 0 (limit 1.0e-06)
+PASS	acc1	ours largest difference 0.0e+00	theirs 0 (limit 1.0e-06)
+PASS	conf1	ours largest difference 0.0e+00	theirs 0 (limit 1.0e-06)
+PASS	net_conf1	ours largest difference 0.0e+00	theirs 0 (limit 1.0e-06)
+PASS	cal1	ours largest difference 0.0e+00	theirs 0 (limit 1.0e-06)
+PASS	iq	ours largest difference 0.0e+00	theirs 0 (limit 1.0e-06)
+PASS	session	ours largest difference 0.0e+00	theirs 0 (limit 1.0e-06)
+PASS	subject_treat	ours largest difference 0.0e+00	theirs 0 (limit 1.0e-06)
+
+TIER 2: wrong versions that must miss the match rule (PASS means that the wrong version is caught)
+PASS	percentile rule of numpy	ours 5.81 3.86 5.73 2.30	theirs 5.84 3.86 5.80 2.30
+PASS	calibration left as it is	ours 5.84 3.86 5.84 3.86	theirs 5.84 3.86 5.80 2.30
+
+187 of 192 checks passed
+
+python3 -I code/run_all.py inputs  6.33s user 5.95s system 237% cpu 5.168 total
