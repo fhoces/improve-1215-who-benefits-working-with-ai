@@ -87,3 +87,7 @@ The command prints the checks and writes the results to `out`. It stops with a m
 - `log/frozen.txt`: what was fixed before the first run. `log/tier1_frozen.txt`: the first part, frozen before the second. `log/tier1_first_run.txt` and `log/tier2_first_run.txt`: the first runs. `log/clean_copy_and_planted.txt`: the tests with copies.
 - `out/checks.txt`: every check with its pair of numbers. `out/checks_tier1.txt`: the checks of the first part alone, as frozen.
 - `out/tier1_*.tsv` and `out/tier2_*.tsv`: Table 2, Figure 2 and Figure 3 from the prepared data and from the raw exports. `out/tier2_counts.tsv`: how the sample is reached. `out/choices.tsv`: the choices.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 6 of 6, does not change.
