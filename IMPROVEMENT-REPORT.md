@@ -5,8 +5,8 @@
 | Study | The ABC's of Who Benefits from Working with AI: Ability, Beliefs, and Calibration |
 | Authors | Andrew Caplin, David J. Deming, Shangwen Li, Daniel J. Martin, Philip Marx, Ben Weidmann and Kadachi Jiada Ye, 2025 |
 | Version used | Management Science, Articles in Advance, https://doi.org/10.1287/mnsc.2024.08994. NBER Working Paper 33021 (2024) gives the same main numbers |
-| Census score before | 4 of 7: code and data are public, and the code needs Stata, a licensed program |
-| Census score after | 7 of 7: the main result runs again with free software from the raw files; marks "our translation; raw files as the authors posted them" |
+| Census score before | 3 of 6: code and data are public, and the code needs Stata, a licensed program |
+| Census score after | 6 of 6: the main result runs again with free software from the raw files; marks "our translation; raw files as the authors posted them" |
 | Date | 25 December 2026 |
 | Done by | Claude Opus 5.6 (claude-opus-5-6), under the census project's improvement protocol |
 | Cost | 3.58 dollars at API list prices: 1.84 for the searches, the code and its checks and 1.74 for the second check and this repository |
