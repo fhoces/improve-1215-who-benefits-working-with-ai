@@ -87,7 +87,8 @@ def check_tier(ck, r, inp, printed, tag):
 
 
 def must_fail(ck, r, printed, tag):
-    """Wrong versions of the last step. Each has to miss the printed numbers."""
+    """Wrong versions of the last step. Each has to miss the printed numbers. Their values are not printed: the journal's terms
+    cover the calculations of the paper, and these are others."""
     w = r["skills"]
     want = dict(printed[printed.what == "spread"][["case", "value"]].values)
     ck.note(f"{tag}: wrong versions that must miss the match rule (PASS means that the wrong version is caught)")
@@ -95,7 +96,7 @@ def must_fail(ck, r, printed, tag):
                      ("calibration left as it is", {"counterfactual_cal": None})]:
         f = tier1.figure3(w, **kw).set_index("case").spread
         got = {c: f"{f[c]:.2f}" for c in want}
-        ck.add(name, " ".join(got.values()), " ".join(want.values()), got != want)
+        ck.add(name, "not shown", " ".join(want.values()), got != want)
 
 
 def main():

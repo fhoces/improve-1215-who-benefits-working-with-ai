@@ -1,5 +1,5 @@
 choice	what we do	where it comes from	effect on the main number
-percentile rule	that of Stata's "summarize, detail": position n*p/100, next value up, or the mean of two neighbours at a whole number	analysis_primary.do lines 71 and 72; the article does not name a rule	with numpy's default rule the spreads without AI are 5.81 and 5.73 in place of 5.84 and 5.80
+percentile rule	that of Stata's "summarize, detail": position n*p/100, next value up, or the mean of two neighbours at a whole number	analysis_primary.do lines 71 and 72; the article does not name a rule	with numpy's default rule the two spreads without AI do not come out as printed
 calibration set to 0	the regression is kept and every participant gets calibration 0 in the prediction	analysis_primary.do lines 66 to 68; article, section 4.3	this is the counterfactual itself
 IQ in the regression of Figure 3	accuracy, calibration and the puzzle score, each times the treatment	analysis_primary.do line 63; the article says "Equation (3)" and "each skill"	without the puzzle score the spreads are 5.76, 3.72, 5.75 and 2.08
 standard errors	White errors times n/(n-k), as "robust" in Stata	analysis_primary.do lines 10 to 20	none, the spreads use no errors

@@ -82,9 +82,11 @@ PASS	session	ours largest difference 0.0e+00	theirs 0 (limit 1.0e-06)
 PASS	subject_treat	ours largest difference 0.0e+00	theirs 0 (limit 1.0e-06)
 
 TIER 1: wrong versions that must miss the match rule (PASS means that the wrong version is caught)
-PASS	percentile rule of numpy	ours 5.81 3.86 5.73 2.30	theirs 5.84 3.86 5.80 2.30
-PASS	calibration left as it is	ours 5.84 3.86 5.84 3.86	theirs 5.84 3.86 5.80 2.30
+PASS	percentile rule of numpy	ours not shown	theirs 5.84 3.86 5.80 2.30
+PASS	calibration left as it is	ours not shown	theirs 5.84 3.86 5.80 2.30
 
 72 of 72 checks passed
 
 python3 -I code/run_all.py inputs --tier1-only  3.28s user 2.94s system 273% cpu 2.272 total
+
+(Edited on 1 January 2027: the values of the wrong versions were taken out. Nothing else was changed.)

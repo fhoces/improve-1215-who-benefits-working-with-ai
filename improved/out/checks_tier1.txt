@@ -15,6 +15,9 @@ PASS	rows	ours 117120	theirs 117120
 PASS	rows_kept	ours 116845	theirs 116845
 PASS	answers or images with a missing value	ours 0	theirs 0
 
+TIER 1 (from the prepared file): Table 2 as printed in the article, two decimals
+PASS	coefficients with their errors	ours 20 equal	theirs 20 printed
+
 TIER 1 (from the prepared file): the eight percentiles the authors typed in their code, at four decimals
 PASS	q25, Actual, Without AI	ours 62.639511	theirs 62.63951
 PASS	q75, Actual, Without AI	ours 68.482491	theirs 68.48249
@@ -81,7 +84,7 @@ PASS	session	ours largest difference 0.0e+00	theirs 0 (limit 1.0e-06)
 PASS	subject_treat	ours largest difference 0.0e+00	theirs 0 (limit 1.0e-06)
 
 TIER 1: wrong versions that must miss the match rule (PASS means that the wrong version is caught)
-PASS	percentile rule of numpy	ours 5.81 3.86 5.73 2.30	theirs 5.84 3.86 5.80 2.30
-PASS	calibration left as it is	ours 5.84 3.86 5.84 3.86	theirs 5.84 3.86 5.80 2.30
+PASS	percentile rule of numpy	ours not shown	theirs 5.84 3.86 5.80 2.30
+PASS	calibration left as it is	ours not shown	theirs 5.84 3.86 5.80 2.30
 
-72 of 72 checks passed
+73 of 73 checks passed; 0 known differences, explained in the report
